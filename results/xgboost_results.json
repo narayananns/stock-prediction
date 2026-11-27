@@ -1,0 +1,152 @@
+{
+  "RELIANCE.NS": {
+    "R2_return": -0.1412,
+    "DirAcc": 47.0,
+    "top_features": [
+      {
+        "feature": "crude_ret",
+        "importance": 0.0335
+      },
+      {
+        "feature": "india_vix",
+        "importance": 0.0334
+      },
+      {
+        "feature": "vol_10",
+        "importance": 0.0319
+      },
+      {
+        "feature": "days_since_earnings",
+        "importance": 0.0297
+      },
+      {
+        "feature": "ret_lag1",
+        "importance": 0.0289
+      },
+      {
+        "feature": "vol_5",
+        "importance": 0.0288
+      }
+    ]
+  },
+  "TCS.NS": {
+    "R2_return": -0.3768,
+    "DirAcc": 48.31,
+    "top_features": [
+      {
+        "feature": "earnings_soon",
+        "importance": 0.0356
+      },
+      {
+        "feature": "vol_10",
+        "importance": 0.0322
+      },
+      {
+        "feature": "is_month_end",
+        "importance": 0.0311
+      },
+      {
+        "feature": "days_to_earnings",
+        "importance": 0.0305
+      },
+      {
+        "feature": "crude_ret",
+        "importance": 0.0297
+      },
+      {
+        "feature": "sp500_ret_lag1",
+        "importance": 0.0294
+      }
+    ]
+  },
+  "INFY.NS": {
+    "R2_return": -0.1371,
+    "DirAcc": 47.75,
+    "top_features": [
+      {
+        "feature": "ret_lag5",
+        "importance": 0.0352
+      },
+      {
+        "feature": "days_to_earnings",
+        "importance": 0.0342
+      },
+      {
+        "feature": "india_vix",
+        "importance": 0.0306
+      },
+      {
+        "feature": "earnings_soon",
+        "importance": 0.0295
+      },
+      {
+        "feature": "ret_lag1",
+        "importance": 0.0294
+      },
+      {
+        "feature": "crude_ret",
+        "importance": 0.0291
+      }
+    ]
+  },
+  "HDFCBANK.NS": {
+    "R2_return": -0.7473,
+    "DirAcc": 47.38,
+    "top_features": [
+      {
+        "feature": "india_vix",
+        "importance": 0.0431
+      },
+      {
+        "feature": "BB_Middle",
+        "importance": 0.0413
+      },
+      {
+        "feature": "days_since_split",
+        "importance": 0.0408
+      },
+      {
+        "feature": "gold_ret_lag1",
+        "importance": 0.0343
+      },
+      {
+        "feature": "MACD_Signal",
+        "importance": 0.0314
+      },
+      {
+        "feature": "vol_5",
+        "importance": 0.0287
+      }
+    ]
+  },
+  "ICICIBANK.NS": {
+    "R2_return": -0.0371,
+    "DirAcc": 49.81,
+    "top_features": [
+      {
+        "feature": "ret_lag4",
+        "importance": 0.0373
+      },
+      {
+        "feature": "days_to_earnings",
+        "importance": 0.0349
+      },
+      {
+        "feature": "india_vix",
+        "importance": 0.0347
+      },
+      {
+        "feature": "ret_lag5",
+        "importance": 0.0323
+      },
+      {
+        "feature": "sp500_ret_lag1",
+        "importance": 0.0323
+      },
+      {
+        "feature": "crude_ret",
+        "importance": 0.0307
+      }
+    ]
+  }
+}

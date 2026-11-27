@@ -1,0 +1,11 @@
+{
+  "symbol_checked": "RELIANCE.NS",
+  "all_passed": true,
+  "checks": {
+    "target_is_next_day_close": true,
+    "scaler_fit_on_train_only": true,
+    "window_precedes_target": true,
+    "chronological_split": true,
+    "seed_deterministic": true
+  }
+}

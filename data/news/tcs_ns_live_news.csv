@@ -1,0 +1,11 @@
+date,stock_symbol,headline,source,positive_score,neutral_score,negative_score,sentiment_label,sentiment_score
+2026-08-29,TCS.NS,Porsche (XTRA:P911) Stock May Be 13% Undervalued Following Its MHP Sale,Simply Wall St.,0.2234947234392166,0.0551341250538826,0.7213711738586426,negative,-0.49787645041942596
+2026-09-01,TCS.NS,REZOLVE AI PLC Q2 2026 Earnings Call Summary,Moby,0.023679252713918686,0.8946446776390076,0.08167606592178345,neutral,-0.05799681320786476
+2026-09-01,TCS.NS,"Rezolve AI revenue jumps nearly 20-fold in H1, but losses widen and shares slide",Proactive,0.26128649711608887,0.02480587176978588,0.7139075398445129,negative,-0.4526210427284241
+2026-09-01,TCS.NS,Rezolve AI Stock Drops After Net Loss Widens – CEO Says Google Is ‘Just The Beginning’ With More Deals In Pipeline,Stocktwits,0.014368600212037563,0.029517140239477158,0.9561142325401306,negative,-0.941745632328093
+2026-09-01,TCS.NS,Rezolve AI H1 Earnings Call Highlights,MarketBeat,0.07746055722236633,0.8420664072036743,0.08047309517860413,neutral,-0.003012537956237793
+2026-09-01,TCS.NS,Tata Consultancy Services Stock And Other Indian Dividend Anchors Built For Steady Income,Simply Wall St.,0.8271548748016357,0.12234054505825043,0.05050453916192055,positive,0.7766503356397152
+2026-09-02,TCS.NS,RZLV Stock Stares At Worst Week Since June Despite 21X Revenue Jump: Retail Keeps The Faith,Stocktwits,0.06613928079605103,0.023434650152921677,0.910426139831543,negative,-0.8442868590354919
+2026-09-03,TCS.NS,"Rezolve’s (RZLV) Revenue Surge Is Turning Heads, but at What Cost?",Insider Monkey,0.06907401233911514,0.5973418354988098,0.3335840702056885,neutral,-0.26451005786657333
+2026-09-10,TCS.NS,Trump administration proposes axing grace period for H-1B visa holders after job loss,Reuters,0.0673086866736412,0.5431583523750305,0.38953298330307007,neutral,-0.32222429662942886
+2026-09-21,TCS.NS,Becoming ‘AI native’ might not be as profitable as you think. Unless your company does it right,FastCompany,0.03862091153860092,0.9376621842384338,0.02371690236032009,neutral,0.01490400917828083

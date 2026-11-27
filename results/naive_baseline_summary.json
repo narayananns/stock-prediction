@@ -1,0 +1,6 @@
+{
+  "models_beating_naive_rmse": 0,
+  "total_model_stock_pairs": 20,
+  "mean_directional_accuracy_pct": 51.19,
+  "interpretation": "On price levels no model reliably beats the random walk; directional accuracy is near 50% (chance)."
+}

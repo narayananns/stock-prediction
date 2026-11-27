@@ -1,0 +1,6 @@
+Stock,Ensemble_DirAcc,Best_individual,Best_ind_DirAcc,n_models
+RELIANCE.NS,52.7,Hybrid,52.51,4
+TCS.NS,49.35,GRU,50.47,4
+INFY.NS,51.02,LSTM,49.35,4
+HDFCBANK.NS,52.51,Transformer,54.0,4
+ICICIBANK.NS,52.14,LSTM,52.14,4

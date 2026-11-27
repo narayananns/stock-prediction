@@ -1,0 +1,11 @@
+date,stock_symbol,headline,source,positive_score,neutral_score,negative_score,sentiment_label,sentiment_score
+2026-08-18,ICICIBANK.NS,Swiggy shareholders back move for Indian-owned status,Reuters,0.1849239468574524,0.7628350853919983,0.05224097520112991,neutral,0.13268297165632248
+2026-08-20,ICICIBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading,MT Newswires,0.025871530175209045,0.01051365491002798,0.963614821434021,negative,-0.937743291258812
+2026-08-25,ICICIBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Rise in Tuesday Trading,MT Newswires,0.9010361433029175,0.03202950209379196,0.06693438440561295,positive,0.8341017588973045
+2026-08-26,ICICIBANK.NS,Prudential to sell 2% stake in ICICI Prudential AMC worth about $333 million,Reuters,0.04937448352575302,0.9373525381088257,0.013272994197905064,neutral,0.03610148932784796
+2026-08-27,ICICIBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Head Slightly Lower in Thursday Trading,MT Newswires,0.021508367732167244,0.01022719219326973,0.9682644009590149,negative,-0.9467560332268476
+2026-08-31,ICICIBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Start Week Lower in Monday Trading,MT Newswires,0.012313101440668106,0.0189611054956913,0.968725860118866,negative,-0.9564127586781979
+2026-09-02,ICICIBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Rise in Wednesday Trading,MT Newswires,0.8915432691574097,0.03404200077056885,0.07441479712724686,positive,0.8171284720301628
+2026-09-11,ICICIBANK.NS,India and Russia Are Finding Another Way Around the Dollar,Moby,0.33577266335487366,0.6505913138389587,0.013636022806167603,neutral,0.32213664054870605
+2026-09-11,ICICIBANK.NS,ICICI Prudential AMC gets clearance to buy up to 9.95% of four lenders,Retail Banker International,0.7672742009162903,0.22363197803497314,0.009093827567994595,positive,0.7581803733482957
+2026-09-21,ICICIBANK.NS,Apple Pay to launch in India next month with Axis Bank- report,Electronic Payments,0.2257421612739563,0.7668675780296326,0.007390287239104509,neutral,0.2183518740348518

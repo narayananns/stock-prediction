@@ -1,0 +1,11 @@
+date,stock_symbol,headline,source,positive_score,neutral_score,negative_score,sentiment_label,sentiment_score
+2026-09-01,HDFCBANK.NS,HDFC Bank Hits 30-Month Low as CEO Exit Deepens Overhang,GuruFocus.com,0.02487502247095108,0.03357542306184769,0.9415494799613953,negative,-0.9166744574904442
+2026-09-07,HDFCBANK.NS,BNPQY or HDB: Which Is the Better Value Stock Right Now?,Zacks,0.037945084273815155,0.9186521768569946,0.043402764946222305,neutral,-0.00545768067240715
+2026-09-10,HDFCBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Fall in Thursday Trading,MT Newswires,0.01753469556570053,0.01021028682589531,0.9722550511360168,negative,-0.9547203555703163
+2026-09-10,HDFCBANK.NS,"India’s NPCI, HDFC tie up to launch sovereign AI retail banking model",Retail Banker International,0.3090520203113556,0.6840375065803528,0.006910450756549835,neutral,0.30214156955480576
+2026-09-21,HDFCBANK.NS,Microsoft Stays Flat as Hyderabad Adds AI Capacity Without Water Cooling,GuruFocus.com,0.5438160300254822,0.11363514512777328,0.34254878759384155,positive,0.20126724243164062
+2026-09-21,HDFCBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading,MT Newswires,0.8965610265731812,0.033060941845178604,0.07037799805402756,positive,0.8261830285191536
+2026-09-21,HDFCBANK.NS,Apple Pay to launch in India next month with Axis Bank- report,Electronic Payments,0.2257421612739563,0.7668675780296326,0.007390287239104509,neutral,0.2183518740348518
+2026-09-22,HDFCBANK.NS,Microsoft Drops as Three-Zone Hyderabad Region Goes Live,GuruFocus.com,0.015843795612454414,0.03785787895321846,0.9462983012199402,negative,-0.9304545056074858
+2026-09-24,HDFCBANK.NS,WF vs. HDB: Which Stock Should Value Investors Buy Now?,Zacks,0.03338063135743141,0.9344325065612793,0.03218691051006317,neutral,0.0011937208473682404
+2026-09-25,HDFCBANK.NS,Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading; Down for Week,MT Newswires,0.03351597487926483,0.012554211542010307,0.9539298415184021,negative,-0.9204138666391373

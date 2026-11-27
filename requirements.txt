@@ -1,0 +1,29 @@
+# --- Core data / ML ---
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+joblib>=1.4.2
+
+# --- Deep learning (baselines + hybrid) ---
+tensorflow>=2.17.0
+keras>=3.4.0
+
+# --- Market data & technical indicators ---
+yfinance>=0.2.43
+ta>=0.11.0
+
+# --- Financial news + FinBERT sentiment (Phase 5-6) ---
+transformers>=4.44.0
+torch>=2.3.0
+requests>=2.32.0
+feedparser>=6.0.11
+
+# --- Config / reproducibility ---
+pyyaml>=6.0.1
+
+# --- Visualization ---
+matplotlib>=3.8.0
+plotly>=5.22.0
+
+# --- Dashboard ---
+streamlit>=1.37.0

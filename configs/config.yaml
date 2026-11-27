@@ -1,0 +1,178 @@
+# =====================================================================
+# Hybrid LSTM-Transformer + FinBERT Stock Forecasting — Master Config
+# Single source of truth for reproducibility (spec §29).
+# =====================================================================
+
+project:
+  name: "Hybrid LSTM-Transformer + FinBERT Stock Forecasting"
+  target: "next_day_close"          # prediction target
+  task: "regression"                # NOT classification
+
+reproducibility:
+  seed: 42                          # applied to random / numpy / tensorflow
+
+# --- Data -------------------------------------------------------------
+data:
+  source: "yfinance"
+  stocks:                           # NSE representative stocks (spec §2)
+    - RELIANCE.NS
+    - TCS.NS
+    - INFY.NS
+    - HDFCBANK.NS
+    - ICICIBANK.NS
+  start_date: "2015-01-01"          # spec §3
+  end_date: "2025-12-31"
+  interval: "1d"                    # daily bars
+  market_features:                  # spec §4 — Adj Close retrieved but NOT a model feature
+    - Open
+    - High
+    - Low
+    - Close
+    - Volume
+  target_column: "Close"
+
+# --- Technical indicators (spec §5) -----------------------------------
+indicators:
+  sma_window: 20
+  ema_window: 20
+  rsi_window: 14
+  macd: true                        # + signal + histogram
+  bollinger: true                   # window 20, dev 2 -> upper/middle/lower
+  atr_window: 14
+  # Final model feature columns (documented actual usage):
+  feature_columns:
+    - Open
+    - High
+    - Low
+    - Close
+    - Volume
+    - SMA_20
+    - EMA_20
+    - RSI_14
+    - MACD
+    - MACD_Signal
+    - MACD_Hist
+    - BB_Upper
+    - BB_Middle
+    - BB_Lower
+    - ATR
+
+# --- Financial news + FinBERT (spec §6-7) -----------------------------
+# NOTE: historical-news source is an OPEN DECISION (see PROJECT_PLAN.md §4).
+# These settings define the schema/method; the source is resolved in Phase 5.
+news:
+  enabled: true
+  # Historical source (free archive decision, 2026-08-13): Kaggle Times of India
+  # headlines archive (CC0, 2001-2023). GDELT/Dataverse blocked in this env.
+  kaggle_dataset: "therohk/india-headlines-news-dataset"
+  raw_filename: "india-news-headlines.csv"
+  source_name: "Times of India"
+  # Per-stock headline match patterns (regex, case-insensitive). Broad group
+  # matches (e.g. plain 'reliance') are intentional and documented as a caveat.
+  keywords:
+    RELIANCE.NS: 'reliance industries|mukesh ambani|\bril\b|\breliance\b'
+    TCS.NS: 'tata consultancy|\btcs\b'
+    INFY.NS: 'infosys'
+    HDFCBANK.NS: 'hdfc bank'
+    ICICIBANK.NS: 'icici bank'
+  finbert_model: "ProsusAI/finbert"
+  sentiment_labels: [positive, neutral, negative]
+  # Numerical features fed to the model:
+  sentiment_features:
+    - positive_score
+    - neutral_score
+    - negative_score
+    - sentiment_score              # positive_score - negative_score
+  aggregation: "daily_mean"        # multi-article -> per-day mean (spec §7)
+  align: "day_T_predicts_T+1"      # no future-information leakage (spec §6)
+  columns:                         # news dataset schema (spec §7)
+    - date
+    - stock_symbol
+    - headline
+    - source
+    - sentiment_label
+    - positive_score
+    - neutral_score
+    - negative_score
+    - sentiment_score
+
+# --- Preprocessing / windowing (spec §8-11) ---------------------------
+preprocessing:
+  lookback: 60                     # 60-day sliding window
+  train_ratio: 0.80                # chronological 80/20 (no shuffling)
+  scaler: "minmax"                 # fit on TRAIN ONLY
+  scaler_file: "stock_scaler.joblib"
+  # Multi-output next-day targets. Close is the paper's primary target (spec §4);
+  # Open/High/Low come along so the dashboard can show a predicted candlestick.
+  target_columns: [Open, High, Low, Close]
+
+# --- Training (spec §15) ----------------------------------------------
+training:
+  optimizer: "adam"
+  loss: "mse"
+  metrics: ["mae"]
+  epochs: 60
+  batch_size: 32
+  learning_rate: 0.001
+  shuffle: false                   # NEVER shuffle time series
+  early_stopping:
+    monitor: "val_loss"
+    patience: 12
+    restore_best_weights: true
+  reduce_lr:
+    monitor: "val_loss"
+    patience: 6
+    factor: 0.5
+    min_lr: 0.000001
+
+# --- Model architectures (spec §12-13) --------------------------------
+models:
+  lstm:
+    units: [128, 64]
+    dropout: 0.2
+    dense: 32
+  gru:
+    units: [128, 64]
+    dropout: 0.2
+    dense: 32
+  transformer:
+    d_model: 64
+    num_heads: 4
+    head_size: 32
+    ff_dim: 128
+    num_blocks: 2
+    dropout: 0.2
+  hybrid:
+    lstm_units: 64
+    d_model: 64
+    num_heads: 4
+    head_size: 32
+    ff_dim: 128
+    num_blocks: 1
+    dropout: 0.2
+  hybrid_finbert:                  # extended proposed (spec §13) — Phase 13
+    lstm_units: 64
+    d_model: 64
+    num_heads: 4
+    head_size: 32
+    ff_dim: 128
+    num_blocks: 1
+    dropout: 0.2
+    fusion: "concat"               # market/indicator repr + sentiment repr
+
+# --- Evaluation (spec §17) --------------------------------------------
+evaluation:
+  metrics: [RMSE, MAE, MAPE, R2]   # regression only — no accuracy/F1
+
+# --- Paths ------------------------------------------------------------
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_market: "data/market"
+  data_news: "data/news"
+  models: "models"
+  results: "results"
+  figures: "results/figures"
+  metrics: "results/metrics"
+  predictions: "results/predictions"
+  tables: "results/tables"

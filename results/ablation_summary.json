@@ -1,0 +1,218 @@
+{
+  "per_stock": [
+    {
+      "Stock": "RELIANCE.NS",
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 50.34,
+      "MAE": 41.55,
+      "MAPE": 2.89,
+      "R2": 0.8002
+    },
+    {
+      "Stock": "RELIANCE.NS",
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 77.03,
+      "MAE": 64.2,
+      "MAPE": 4.43,
+      "R2": 0.5321
+    },
+    {
+      "Stock": "RELIANCE.NS",
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 445.4,
+      "MAE": 430.94,
+      "MAPE": 30.57,
+      "R2": -14.6418
+    },
+    {
+      "Stock": "RELIANCE.NS",
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 256.89,
+      "MAE": 232.68,
+      "MAPE": 16.21,
+      "R2": -4.2031
+    },
+    {
+      "Stock": "TCS.NS",
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 112.22,
+      "MAE": 87.51,
+      "MAPE": 2.3,
+      "R2": 0.9368
+    },
+    {
+      "Stock": "TCS.NS",
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 312.37,
+      "MAE": 258.13,
+      "MAPE": 6.65,
+      "R2": 0.51
+    },
+    {
+      "Stock": "TCS.NS",
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 1730.13,
+      "MAE": 1674.06,
+      "MAPE": 44.17,
+      "R2": -14.0308
+    },
+    {
+      "Stock": "TCS.NS",
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 435.31,
+      "MAE": 370.56,
+      "MAPE": 9.75,
+      "R2": 0.0485
+    },
+    {
+      "Stock": "INFY.NS",
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 61.19,
+      "MAE": 46.93,
+      "MAPE": 2.71,
+      "R2": 0.8772
+    },
+    {
+      "Stock": "INFY.NS",
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 50.14,
+      "MAE": 38.37,
+      "MAPE": 2.25,
+      "R2": 0.9175
+    },
+    {
+      "Stock": "INFY.NS",
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 557.62,
+      "MAE": 533.53,
+      "MAPE": 31.95,
+      "R2": -9.1984
+    },
+    {
+      "Stock": "INFY.NS",
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 559.92,
+      "MAE": 532.26,
+      "MAPE": 31.79,
+      "R2": -9.2828
+    },
+    {
+      "Stock": "HDFCBANK.NS",
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 41.71,
+      "MAE": 33.47,
+      "MAPE": 3.7,
+      "R2": 0.8031
+    },
+    {
+      "Stock": "HDFCBANK.NS",
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 93.9,
+      "MAE": 82.86,
+      "MAPE": 9.96,
+      "R2": 0.0023
+    },
+    {
+      "Stock": "HDFCBANK.NS",
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 175.87,
+      "MAE": 151.79,
+      "MAPE": 16.54,
+      "R2": -2.5001
+    },
+    {
+      "Stock": "HDFCBANK.NS",
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 130.3,
+      "MAE": 107.27,
+      "MAPE": 11.63,
+      "R2": -0.9213
+    },
+    {
+      "Stock": "ICICIBANK.NS",
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 114.81,
+      "MAE": 95.69,
+      "MAPE": 7.22,
+      "R2": 0.4356
+    },
+    {
+      "Stock": "ICICIBANK.NS",
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 229.35,
+      "MAE": 197.09,
+      "MAPE": 15.0,
+      "R2": -1.2522
+    },
+    {
+      "Stock": "ICICIBANK.NS",
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 170.38,
+      "MAE": 148.28,
+      "MAPE": 11.76,
+      "R2": -0.243
+    },
+    {
+      "Stock": "ICICIBANK.NS",
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 701.02,
+      "MAE": 684.81,
+      "MAPE": 54.33,
+      "R2": -20.0421
+    }
+  ],
+  "average": [
+    {
+      "Arm": "A",
+      "Config": "LSTM + market",
+      "RMSE": 76.054,
+      "MAE": 61.03,
+      "MAPE": 3.764,
+      "R2": 0.771
+    },
+    {
+      "Arm": "B",
+      "Config": "LSTM + indicators",
+      "RMSE": 152.558,
+      "MAE": 128.13,
+      "MAPE": 7.658,
+      "R2": 0.142
+    },
+    {
+      "Arm": "C",
+      "Config": "Hybrid",
+      "RMSE": 615.88,
+      "MAE": 587.72,
+      "MAPE": 26.998,
+      "R2": -8.123
+    },
+    {
+      "Arm": "D",
+      "Config": "Hybrid + FinBERT",
+      "RMSE": 416.688,
+      "MAE": 385.516,
+      "MAPE": 24.742,
+      "R2": -6.88
+    }
+  ]
+}

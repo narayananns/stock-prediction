@@ -1,0 +1,10 @@
+{
+  "cases_news_helps": 9,
+  "total_cases": 20,
+  "per_model_helps": {
+    "LSTM": 2,
+    "GRU": 1,
+    "Transformer": 2,
+    "Hybrid": 4
+  }
+}

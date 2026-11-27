@@ -1,0 +1,22 @@
+{
+  "rows": 2438,
+  "columns": [
+    "Date",
+    "Adj_Close",
+    "Close",
+    "High",
+    "Low",
+    "Open",
+    "Volume",
+    "SMA_20",
+    "EMA_20",
+    "RSI_14",
+    "MACD",
+    "MACD_Signal",
+    "MACD_Hist",
+    "BB_Upper",
+    "BB_Middle",
+    "BB_Lower",
+    "ATR"
+  ]
+}

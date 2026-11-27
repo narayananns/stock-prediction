@@ -1,0 +1,25 @@
+{
+  "refreshed_on": "2026-11-26",
+  "stocks": {
+    "RELIANCE.NS": {
+      "status": "failed",
+      "error": "No data returned for symbol: RELIANCE.NS"
+    },
+    "TCS.NS": {
+      "status": "failed",
+      "error": "No data returned for symbol: TCS.NS"
+    },
+    "INFY.NS": {
+      "status": "failed",
+      "error": "No data returned for symbol: INFY.NS"
+    },
+    "HDFCBANK.NS": {
+      "status": "failed",
+      "error": "No data returned for symbol: HDFCBANK.NS"
+    },
+    "ICICIBANK.NS": {
+      "status": "failed",
+      "error": "No data returned for symbol: ICICIBANK.NS"
+    }
+  }
+}

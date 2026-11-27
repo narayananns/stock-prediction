@@ -1,0 +1,79 @@
+{
+  "stocks": {
+    "RELIANCE.NS": {
+      "status": "ok",
+      "raw_rows": 2715,
+      "featured_rows": 2682,
+      "dropped_warmup_rows": 33,
+      "feature_count": 15,
+      "train_sequences": 2085,
+      "test_sequences": 537,
+      "sequence_shape": [
+        60,
+        15
+      ],
+      "split_index": 2145,
+      "featured_path": "data\\processed\\reliance_ns_featured.csv"
+    },
+    "TCS.NS": {
+      "status": "ok",
+      "raw_rows": 2715,
+      "featured_rows": 2682,
+      "dropped_warmup_rows": 33,
+      "feature_count": 15,
+      "train_sequences": 2085,
+      "test_sequences": 537,
+      "sequence_shape": [
+        60,
+        15
+      ],
+      "split_index": 2145,
+      "featured_path": "data\\processed\\tcs_ns_featured.csv"
+    },
+    "INFY.NS": {
+      "status": "ok",
+      "raw_rows": 2715,
+      "featured_rows": 2682,
+      "dropped_warmup_rows": 33,
+      "feature_count": 15,
+      "train_sequences": 2085,
+      "test_sequences": 537,
+      "sequence_shape": [
+        60,
+        15
+      ],
+      "split_index": 2145,
+      "featured_path": "data\\processed\\infy_ns_featured.csv"
+    },
+    "HDFCBANK.NS": {
+      "status": "ok",
+      "raw_rows": 2715,
+      "featured_rows": 2682,
+      "dropped_warmup_rows": 33,
+      "feature_count": 15,
+      "train_sequences": 2085,
+      "test_sequences": 537,
+      "sequence_shape": [
+        60,
+        15
+      ],
+      "split_index": 2145,
+      "featured_path": "data\\processed\\hdfcbank_ns_featured.csv"
+    },
+    "ICICIBANK.NS": {
+      "status": "ok",
+      "raw_rows": 2715,
+      "featured_rows": 2682,
+      "dropped_warmup_rows": 33,
+      "feature_count": 15,
+      "train_sequences": 2085,
+      "test_sequences": 537,
+      "sequence_shape": [
+        60,
+        15
+      ],
+      "split_index": 2145,
+      "featured_path": "data\\processed\\icicibank_ns_featured.csv"
+    }
+  }
+}

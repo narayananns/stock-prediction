@@ -1,0 +1,11 @@
+date,stock_symbol,headline,source,positive_score,neutral_score,negative_score,sentiment_label,sentiment_score
+2026-08-27,INFY.NS,Asian Equities Traded in the US as American Depositary Receipts Head Slightly Lower in Thursday Trading,MT Newswires,0.021508367732167244,0.01022719219326973,0.9682644009590149,negative,-0.9467560332268476
+2026-09-10,INFY.NS,Trump administration proposes axing grace period for H-1B visa holders after job loss,Reuters,0.06730867177248001,0.5431583523750305,0.3895329236984253,neutral,-0.3222242519259453
+2026-09-14,INFY.NS,Asian Equities Traded in the US as American Depositary Receipts Fall Sharply in Monday Trading,MT Newswires,0.01946876011788845,0.008868800476193428,0.9716623425483704,negative,-0.9521935824304819
+2026-09-16,INFY.NS,Former Infosys chief’s AI startup nabs another $53M,TechCrunch,0.21495915949344635,0.7675596475601196,0.017481178045272827,neutral,0.19747798144817352
+2026-09-19,INFY.NS,Infosys (INFY) Lands a Brake Maker as Growth Stays in Low Gear,Insider Monkey,0.8746424913406372,0.11331523209810257,0.012042246758937836,positive,0.8626002445816994
+2026-09-19,INFY.NS,India's Silicon Valley Is Straining Under Its Own Growth,Bloomberg,0.017063936218619347,0.04995992034673691,0.9329761862754822,negative,-0.9159122500568628
+2026-09-24,INFY.NS,"Chainlink’s Infosys Deal: 1.7 Billion Bank Accounts, But Why Did LINK Drop 4%?",24/7 Wall St.,0.01126144453883171,0.044715993106365204,0.9440226554870605,negative,-0.9327612109482288
+2026-09-25,INFY.NS,Chainlink Jumped 12% in a Day. Can It Reach $15 by the End of October?,24/7 Wall St.,0.14565713703632355,0.8410834670066833,0.013259447179734707,neutral,0.13239768985658884
+2026-09-25,INFY.NS,"Litecoin, Cardano, Stellar, and Chainlink All Outperformed Bitcoin This Week. Which Rally Has the Strongest Support?",24/7 Wall St.,0.3002307713031769,0.6776078939437866,0.02216130867600441,neutral,0.27806946262717247
+2026-09-27,INFY.NS,Standard Chartered Predicts Chainlink at $200 and XRP at $28 by 2030. Which Will Get There First?,24/7 Wall St.,0.038980890065431595,0.9437731504440308,0.01724594458937645,neutral,0.021734945476055145

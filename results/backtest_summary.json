@@ -1,0 +1,6 @@
+{
+  "cost_per_trade": 0.001,
+  "model": "GRU",
+  "beats_buy_and_hold": 2,
+  "stocks": 5
+}

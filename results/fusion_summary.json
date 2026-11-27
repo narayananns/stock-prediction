@@ -1,0 +1,70 @@
+{
+  "sentiment_columns": [
+    "sent_positive",
+    "sent_neutral",
+    "sent_negative",
+    "sentiment_score"
+  ],
+  "stocks": {
+    "RELIANCE.NS": {
+      "trading_days": 2682,
+      "days_with_news": 584,
+      "news_coverage_pct": 21.77,
+      "sentiment_columns": [
+        "sent_positive",
+        "sent_neutral",
+        "sent_negative",
+        "sentiment_score"
+      ],
+      "fused_path": "data\\processed\\reliance_ns_fused.csv"
+    },
+    "TCS.NS": {
+      "trading_days": 2682,
+      "days_with_news": 284,
+      "news_coverage_pct": 10.59,
+      "sentiment_columns": [
+        "sent_positive",
+        "sent_neutral",
+        "sent_negative",
+        "sentiment_score"
+      ],
+      "fused_path": "data\\processed\\tcs_ns_fused.csv"
+    },
+    "INFY.NS": {
+      "trading_days": 2682,
+      "days_with_news": 396,
+      "news_coverage_pct": 14.77,
+      "sentiment_columns": [
+        "sent_positive",
+        "sent_neutral",
+        "sent_negative",
+        "sentiment_score"
+      ],
+      "fused_path": "data\\processed\\infy_ns_fused.csv"
+    },
+    "HDFCBANK.NS": {
+      "trading_days": 2682,
+      "days_with_news": 175,
+      "news_coverage_pct": 6.52,
+      "sentiment_columns": [
+        "sent_positive",
+        "sent_neutral",
+        "sent_negative",
+        "sentiment_score"
+      ],
+      "fused_path": "data\\processed\\hdfcbank_ns_fused.csv"
+    },
+    "ICICIBANK.NS": {
+      "trading_days": 2682,
+      "days_with_news": 85,
+      "news_coverage_pct": 3.17,
+      "sentiment_columns": [
+        "sent_positive",
+        "sent_neutral",
+        "sent_negative",
+        "sentiment_score"
+      ],
+      "fused_path": "data\\processed\\icicibank_ns_fused.csv"
+    }
+  }
+}

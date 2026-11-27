@@ -1,0 +1,41 @@
+{
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "stocks": {
+    "RELIANCE.NS": {
+      "status": "ok",
+      "rows": 2715,
+      "date_min": "2015-01-01",
+      "date_max": "2025-12-30",
+      "raw_path": "data\\raw\\reliance_ns_raw.csv"
+    },
+    "TCS.NS": {
+      "status": "ok",
+      "rows": 2715,
+      "date_min": "2015-01-01",
+      "date_max": "2025-12-30",
+      "raw_path": "data\\raw\\tcs_ns_raw.csv"
+    },
+    "INFY.NS": {
+      "status": "ok",
+      "rows": 2715,
+      "date_min": "2015-01-01",
+      "date_max": "2025-12-30",
+      "raw_path": "data\\raw\\infy_ns_raw.csv"
+    },
+    "HDFCBANK.NS": {
+      "status": "ok",
+      "rows": 2715,
+      "date_min": "2015-01-01",
+      "date_max": "2025-12-30",
+      "raw_path": "data\\raw\\hdfcbank_ns_raw.csv"
+    },
+    "ICICIBANK.NS": {
+      "status": "ok",
+      "rows": 2715,
+      "date_min": "2015-01-01",
+      "date_max": "2025-12-30",
+      "raw_path": "data\\raw\\icicibank_ns_raw.csv"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": "Times of India",
+  "kaggle_dataset": "therohk/india-headlines-news-dataset",
+  "stocks": {
+    "RELIANCE.NS": {
+      "headlines": 1176,
+      "news_days": 847,
+      "first": "2015-01-11",
+      "last": "2023-06-26",
+      "pattern": "reliance industries|mukesh ambani|\\bril\\b|\\breliance\\b",
+      "path": "data\\news\\reliance_ns_news.csv"
+    },
+    "TCS.NS": {
+      "headlines": 534,
+      "news_days": 408,
+      "first": "2015-01-06",
+      "last": "2023-06-30",
+      "pattern": "tata consultancy|\\btcs\\b",
+      "path": "data\\news\\tcs_ns_news.csv"
+    },
+    "INFY.NS": {
+      "headlines": 795,
+      "news_days": 537,
+      "first": "2015-01-02",
+      "last": "2023-06-27",
+      "pattern": "infosys",
+      "path": "data\\news\\infy_ns_news.csv"
+    },
+    "HDFCBANK.NS": {
+      "headlines": 273,
+      "news_days": 248,
+      "first": "2015-01-09",
+      "last": "2023-06-28",
+      "pattern": "hdfc bank",
+      "path": "data\\news\\hdfcbank_ns_news.csv"
+    },
+    "ICICIBANK.NS": {
+      "headlines": 146,
+      "news_days": 133,
+      "first": "2015-01-31",
+      "last": "2023-06-27",
+      "pattern": "icici bank",
+      "path": "data\\news\\icicibank_ns_news.csv"
+    }
+  }
+}

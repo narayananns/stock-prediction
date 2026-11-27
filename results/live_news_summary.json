@@ -1,0 +1,25 @@
+{
+  "refreshed_on": "2026-11-26",
+  "stocks": {
+    "RELIANCE.NS": {
+      "status": "failed",
+      "error": "Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    },
+    "TCS.NS": {
+      "status": "failed",
+      "error": "Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    },
+    "INFY.NS": {
+      "status": "failed",
+      "error": "Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    },
+    "HDFCBANK.NS": {
+      "status": "failed",
+      "error": "Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    },
+    "ICICIBANK.NS": {
+      "status": "failed",
+      "error": "Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    }
+  }
+}

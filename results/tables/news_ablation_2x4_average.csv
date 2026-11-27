@@ -1,0 +1,5 @@
+Model,RMSE_no_news,RMSE_with_news,R2_no_news,R2_with_news
+GRU,46.918,58.478,0.923,0.887
+Hybrid,615.88,433.668,-8.123,-5.377
+LSTM,152.558,157.324,0.142,0.127
+Transformer,221.846,242.154,-0.234,-0.74

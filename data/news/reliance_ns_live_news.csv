@@ -1,0 +1,11 @@
+date,stock_symbol,headline,source,positive_score,neutral_score,negative_score,sentiment_label,sentiment_score
+2026-07-25,RELIANCE.NS,Reliance Industries Ltd (WBO:RLI) Q1 2027 Earnings Call Highlights: Strong Revenue Growth Amid ...,GuruFocus.com,0.9576400518417358,0.023913241922855377,0.018446745350956917,positive,0.9391933064907789
+2026-07-31,RELIANCE.NS,"India's Reliance ramps up diesel exports to Europe, Brazil in July, sources say",Reuters,0.9421103596687317,0.037518493831157684,0.020371198654174805,positive,0.9217391610145569
+2026-08-05,RELIANCE.NS,Reliance's luxury unit brings Kim Kardashian's SKIMS to India,Reuters,0.18387196958065033,0.8064209222793579,0.009707141667604446,neutral,0.17416482791304588
+2026-08-08,RELIANCE.NS,ELAM: Let’s make deal – not,"Odessa American, Texas",0.10541370511054993,0.8794320821762085,0.015154202468693256,neutral,0.09025950264185667
+2026-08-17,RELIANCE.NS,Rolls-Royce Stock Hits First New High In 14 Years. Firm Announces Engine Project.,Investor's Business Daily,0.6052943468093872,0.33201703429222107,0.06268855929374695,positive,0.5426057875156403
+2026-09-01,RELIANCE.NS,Reliance’s JioHotstar takes its streaming empire global — without sports,TechCrunch,0.14951428771018982,0.8390862345695496,0.011399475857615471,neutral,0.13811481185257435
+2026-09-01,RELIANCE.NS,Meta and Google's Jio Bet Is Heading Toward a $137 Billion Test,GuruFocus.com,0.4000360667705536,0.5811370611190796,0.018826838582754135,neutral,0.38120922818779945
+2026-09-07,RELIANCE.NS,Kering Expands Generation Award to India,WWD,0.7907712459564209,0.2000364065170288,0.009192371740937233,positive,0.7815788742154837
+2026-09-18,RELIANCE.NS,Reliance (NYSE:RS) Gets A Lift From Tax Relief As Valuation Looks Nearly Fair,Simply Wall St.,0.9497880935668945,0.023916034027934074,0.026295924559235573,positive,0.923492169007659
+2026-09-25,RELIANCE.NS,Oil Refiners In Focus After Saudi Exports Rise and Brent Nears $110,Simply Wall St.,0.4899674952030182,0.18795815110206604,0.32207438349723816,positive,0.16789311170578003

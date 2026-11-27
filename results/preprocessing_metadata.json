@@ -1,0 +1,43 @@
+{
+  "feature_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "SMA_20",
+    "EMA_20",
+    "RSI_14",
+    "MACD",
+    "MACD_Signal",
+    "MACD_Hist",
+    "BB_Upper",
+    "BB_Middle",
+    "BB_Lower",
+    "ATR",
+    "sent_positive",
+    "sent_neutral",
+    "sent_negative",
+    "sentiment_score"
+  ],
+  "close_index": 3,
+  "target_columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close"
+  ],
+  "target_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "lookback": 60,
+  "train_ratio": 0.8,
+  "split_index": 2145,
+  "sequence_shape": [
+    60,
+    19
+  ]
+}

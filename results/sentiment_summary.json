@@ -1,0 +1,55 @@
+{
+  "model": "ProsusAI/finbert",
+  "stocks": {
+    "RELIANCE.NS": {
+      "headlines": 1176,
+      "label_counts": {
+        "neutral": 706,
+        "positive": 284,
+        "negative": 186
+      },
+      "mean_sentiment_score": 0.1038,
+      "path": "data\\news\\reliance_ns_news_scored.csv"
+    },
+    "TCS.NS": {
+      "headlines": 534,
+      "label_counts": {
+        "neutral": 258,
+        "positive": 151,
+        "negative": 125
+      },
+      "mean_sentiment_score": 0.0653,
+      "path": "data\\news\\tcs_ns_news_scored.csv"
+    },
+    "INFY.NS": {
+      "headlines": 795,
+      "label_counts": {
+        "neutral": 436,
+        "negative": 196,
+        "positive": 163
+      },
+      "mean_sentiment_score": -0.0168,
+      "path": "data\\news\\infy_ns_news_scored.csv"
+    },
+    "HDFCBANK.NS": {
+      "headlines": 273,
+      "label_counts": {
+        "neutral": 138,
+        "positive": 89,
+        "negative": 46
+      },
+      "mean_sentiment_score": 0.164,
+      "path": "data\\news\\hdfcbank_ns_news_scored.csv"
+    },
+    "ICICIBANK.NS": {
+      "headlines": 146,
+      "label_counts": {
+        "neutral": 82,
+        "negative": 35,
+        "positive": 29
+      },
+      "mean_sentiment_score": -0.0313,
+      "path": "data\\news\\icicibank_ns_news_scored.csv"
+    }
+  }
+}
